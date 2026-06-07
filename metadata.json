@@ -1,0 +1,6 @@
+{
+  "name": "CodeAI",
+  "description": "IDE de desarrollo CodeAI con capacidades de vibeCoding locales, autocompletado avanzado, depuración inteligente y refactorización automática.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
